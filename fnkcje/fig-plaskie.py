@@ -1,5 +1,4 @@
-from math import pi
-PI = pi
+from math import pi as PI
 
 def pp_kwadartu(a:float)->float:
     return a**2
